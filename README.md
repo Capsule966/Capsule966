@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi everyone, I'm Capsule966 🎯
 
-<!--
-**Capsule966/Capsule966** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security engineer · native Lithuanian, fluent Ukrainian
 
-Here are some ideas to get you started:
+> Good morning. Software architect, Java enjoyer. Into synths. Mostly Java & Kotlin. 🎮 🎯
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Enjoys hot sauce. Trying to keep the plants alive.
+
+**What do you do?**
+I'm a security engineer. Code is poetry. Based in Beijing China.
+
+**What are you interested in?**
+Mostly open source, developer tooling and distributed systems.
+
+**What are you working on right now?**
+Exploring side projects; Around Beijing China; Building a tiny web service.
+
+**What do you work with?**
+`Kotlin & Android` · `Bash` · `Lua` · `Swift` · `Perl` · `Java & Kotlin`.
+
+_Cheers!_
